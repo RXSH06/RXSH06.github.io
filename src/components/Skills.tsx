@@ -1,0 +1,74 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { EASE } from "@/lib/motion";
+
+export function Skills() {
+  const skills = [
+    { name: "C / C++", level: "Expert" },
+    { name: "Python", level: "Advanced" },
+    { name: "Arduino", level: "Expert" },
+    { name: "Linux / Shell", level: "Advanced" },
+    { name: "IoT Protocols", level: "Advanced" },
+    { name: "Docker", level: "Intermediate" },
+    { name: "Android Modding", level: "Advanced" },
+    { name: "PCB Design", level: "Intermediate" },
+    { name: "Custom PC Builds", level: "Advanced" },
+    { name: "Android OS Testing", level: "Advanced" },
+  ];
+
+  return (
+    <section id="skills" className="py-32 px-6">
+      <div className="container mx-auto max-w-6xl">
+        <motion.div 
+          initial={{ opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.7, ease: EASE }}
+          className="mb-16"
+        >
+          <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-4">03 / Skills</div>
+          <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
+            Technologies I <span className="text-starlight">work with</span>
+          </h2>
+        </motion.div>
+
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
+          {skills.map((skill, i) => (
+            <motion.div
+              key={skill.name}
+              initial={{ opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.5, delay: i * 0.05, ease: EASE }}
+              className="panel group flex flex-col items-center justify-center p-8 rounded-2xl transition-colors text-center"
+            >
+              <div className="text-lg font-semibold text-zinc-200 mb-2">{skill.name}</div>
+              <div className="text-xs font-medium uppercase tracking-widest text-zinc-500">{skill.level}</div>
+            </motion.div>
+          ))}
+        </div>
+
+        <motion.div 
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          className="flex justify-center gap-6 md:gap-8 mt-24 flex-wrap"
+        >
+          <div className="panel rounded-2xl px-10 py-8 text-center">
+            <div className="text-5xl font-medium tracking-tight text-starlight">30+</div>
+            <div className="font-mono text-[11px] tracking-[0.25em] text-zinc-500 uppercase mt-3">Technologies</div>
+          </div>
+          <div className="panel rounded-2xl px-10 py-8 text-center">
+            <div className="text-5xl font-medium tracking-tight text-starlight">6+</div>
+            <div className="font-mono text-[11px] tracking-[0.25em] text-zinc-500 uppercase mt-3">Projects</div>
+          </div>
+          <div className="panel rounded-2xl px-10 py-8 text-center">
+            <div className="text-5xl font-medium tracking-tight text-starlight">2+</div>
+            <div className="font-mono text-[11px] tracking-[0.25em] text-zinc-500 uppercase mt-3">Years Exp</div>
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}

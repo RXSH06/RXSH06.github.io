@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# agent/tooling config
+/.commandcode/
+
+# scratch media that isn't part of the site
+/creates_a_premium_and_modern_f.mp4
+/Rishi_Kiran_P.pdf
+/assets-src/
