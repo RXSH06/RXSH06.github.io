@@ -1,8 +1,64 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { Pause, Play, ArrowRight } from "lucide-react";
+import { projects } from "@/lib/projects";
+import { motion, useInView } from "framer-motion";
 import Image from "next/image";
 import { EASE } from "@/lib/motion";
+
+const motionQuery = "(prefers-reduced-motion: reduce)";
+
+function watchMotionPreference(update: () => void) {
+  const media = window.matchMedia(motionQuery);
+  media.addEventListener("change", update);
+  return () => media.removeEventListener("change", update);
+}
+
+function ProjectStories() {
+  const container = useRef<HTMLDivElement>(null);
+  const visible = useInView(container, { amount: 0.5 });
+  const reduced = useSyncExternalStore(
+    watchMotionPreference,
+    () => window.matchMedia(motionQuery).matches,
+    () => true,
+  );
+  const [index, setIndex] = useState(0);
+  const [manualPlay, setManualPlay] = useState<boolean | null>(null);
+  const playing = manualPlay ?? !reduced;
+  const next = () => setIndex(current => (current + 1) % projects.length);
+
+  useEffect(() => {
+    if (!visible || !playing) return;
+    const timer = window.setTimeout(next, 8000);
+    return () => window.clearTimeout(timer);
+  }, [index, playing, visible]);
+
+  return (
+    <div ref={container}>
+      <div className="mb-2 flex items-center gap-1 text-sm font-medium tracking-normal text-violet-200">
+        <span className="mr-auto">{projects[index].name}</span>
+        <button type="button" className="glass-chip grid size-10 place-items-center rounded-full hover:text-white"
+          aria-label={playing ? "Pause project stories" : "Play project stories"}
+          onClick={() => setManualPlay(!playing)}>
+          {playing ? <Pause size={16} /> : <Play size={16} />}
+        </button>
+        <button type="button" className="glass-chip grid size-10 place-items-center rounded-full hover:text-white"
+          aria-label="Next project story" onClick={next}>
+          <ArrowRight size={17} />
+        </button>
+      </div>
+      <div className="grid" aria-live={playing ? "off" : "polite"}>
+        {projects.map((project, i) => (
+          <p key={project.diagram} aria-hidden={index !== i}
+            className={`col-start-1 row-start-1 motion-safe:transition-opacity motion-safe:duration-500 ${index === i ? "opacity-100" : "pointer-events-none select-none opacity-0"}`}>
+            {project.story}
+          </p>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 export function About() {
   const tags = [
@@ -56,7 +112,7 @@ export function About() {
               transition={{ duration: 0.7, delay: 0.15, ease: EASE }}
               className="text-2xl md:text-3xl font-medium leading-snug tracking-tight text-white"
             >
-              I like tracing what happens between a sensor reading and a physical response, like a headlight dipping when another car approaches.
+              <ProjectStories />
             </motion.div>
 
             <motion.div
@@ -70,7 +126,7 @@ export function About() {
                 I graduated from <strong className="text-zinc-200 font-semibold">BMS Institute of Technology & Management</strong> and now work as a <strong className="text-zinc-200 font-semibold">Project Associate at IISc</strong>, where I develop sensor systems.
               </p>
               <p>
-                I use C++ and Python for projects ranging from Arduino monitors to robots that recognize faces and respond to speech.
+                I use Arduino and ESP32 boards to monitor crops and water quality, test vehicle safety features, and sync LEDs with my screen. I also port Android ROMs and build voice assistants for Linux and home automation. In robotics, I use C++ and Python to help robots recognize faces and respond to spoken commands.
               </p>
 
               <div className="flex flex-wrap gap-2 mt-4">

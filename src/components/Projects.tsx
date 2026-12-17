@@ -2,109 +2,11 @@
 
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
+import { projects } from "@/lib/projects";
 import Image from "next/image";
 import { EASE } from "@/lib/motion";
 
 export function Projects() {
-  const projects = [
-    {
-      name: "Ishoku · sweet",
-      japanese: "移植",
-      meaning: "Software porting",
-      diagram: "sweet",
-      alt: "RXSH OS or MagicOS is patched for the Redmi display and camera.",
-      title: "Redmi Note 10 Pro ROM ports (sweet / sweetin)",
-      desc: "I built tools to package RXSH OS 4.0 and port MagicOS 10 to the Redmi Note 10 Pro, with patches for display brightness, 120 Hz refresh and camera compatibility.",
-      tags: ["RN10PRO", "RXSH OS", "MagicOS"],
-      repo: "RN10PRO",
-    },
-    {
-      name: "Ishoku · pipa",
-      japanese: "移植",
-      meaning: "Software porting",
-      diagram: "pipa",
-      alt: "HyperOS or MagicOS userspace sits above the Pad 6 vendor and boot layers.",
-      title: "Xiaomi Pad 6 ROM ports (pipa)",
-      desc: "I paired HyperOS 3 from the Pad 6S Pro and an Android 16 MagicOS image with the Pad 6 hardware stack in two separate ports.",
-      tags: ["PIPA", "HyperOS", "MagicOS"],
-      repo: "PIPA",
-    },
-    {
-      name: "Taiwa",
-      japanese: "対話",
-      meaning: "Dialogue",
-      diagram: "sora",
-      alt: "A local wake word starts a two-way audio session with Gemini Live on Ubuntu.",
-      title: "Sora Desktop Assistant",
-      desc: "Sora listens locally for a wake word on Ubuntu, then uses Gemini Live for real-time voice conversations. It asks before sending messages or deleting files.",
-      tags: ["Linux", "Python", "TypeScript", "Gemini Live"],
-      repo: "sora-desktop-assistant",
-    },
-    {
-      name: "Chōkō",
-      japanese: "調光",
-      meaning: "Light control",
-      diagram: "beam",
-      alt: "A light sensor triggers the switch from high to low beam when headlights approach.",
-      title: "Automatic High / Low Beam",
-      desc: "A light sensor reads ambient light and oncoming headlights, and the controller switches between high and low beam automatically so other drivers aren't dazzled.",
-      tags: ["Arduino", "LDR Sensor", "Relay", "Automotive"],
-    },
-    {
-      name: "Koe",
-      japanese: "声",
-      meaning: "Voice",
-      diagram: "voice",
-      alt: "An I2S microphone and speaker connect to an ESP32-S3 running ESPHome for Home Assistant.",
-      title: "ESP32 Voice Assistant",
-      desc: "ESP32-S3 voice assistant with on-device wake word, I2S mic and speaker — hands-free smart-home control via Home Assistant.",
-      tags: ["ESP32-S3", "ESPHome", "I2S Audio", "Wake Word"],
-    },
-    {
-      name: "Irodori",
-      japanese: "彩り",
-      meaning: "Color",
-      diagram: "light",
-      alt: "HyperHDR samples screen edges and sends colors over Wi-Fi to an ESP32 LED strip.",
-      title: "Screen-Synced Ambient Light",
-      desc: "WLED on an ESP32 drives WS2812B LEDs behind the monitor while HyperHDR captures the screen edges and streams matching colours over Wi-Fi in real time.",
-      tags: ["ESP32", "WLED", "HyperHDR", "WS2812B"],
-    },
-    {
-      name: "Mimamori",
-      japanese: "見守り",
-      meaning: "Watching over",
-      diagram: "car",
-      alt: "Vehicle sensors report to an Arduino that triggers safety alerts.",
-      title: "Vehicle Safety & Monitoring",
-      date: "Designed 2025",
-      desc: "IoT-enabled vehicle monitoring with automated safety features and real-time sensor alerts.",
-      tags: ["C++", "IoT", "Sensors", "Arduino"],
-    },
-    {
-      name: "Saibai",
-      japanese: "栽培",
-      meaning: "Cultivation",
-      diagram: "crop",
-      alt: "Field sensors relay crop conditions to a remote monitor.",
-      title: "Remote Crop Monitoring",
-      date: "Designed 2025",
-      desc: "Remote crop monitoring system preventing weather damage with real-time sensor tracking.",
-      tags: ["IoT", "Sensors", "Arduino", "Remote"],
-    },
-    {
-      name: "Suishitsu",
-      japanese: "水質",
-      meaning: "Water quality",
-      diagram: "water",
-      alt: "A water probe feeds an Arduino that reports treatment status to the cloud.",
-      title: "Greywater Monitoring",
-      date: "Designed 2025",
-      desc: "Arduino-based water quality monitoring with cloud notifications for treatment status.",
-      tags: ["Arduino", "Sensors", "Cloud"],
-    },
-  ];
-
   return (
     <section id="projects" className="py-16 md:py-32 px-6">
       <div className="container mx-auto max-w-6xl">

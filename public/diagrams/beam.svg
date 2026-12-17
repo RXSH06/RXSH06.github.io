@@ -2,44 +2,40 @@
 <title>A light sensor triggers the switch from high to low beam when headlights approach.</title>
 <defs>
 <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
-<path d="M15 0H0V15" stroke="#acaaff" opacity=".10" stroke-width="1"/>
+<path d="M15 0H0V15" stroke="#c4b5fd" opacity=".055" stroke-width="1"/>
 </pattern>
 <radialGradient id="halo">
-<stop stop-color="#ffcf7a" stop-opacity=".16"/>
-<stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/>
+<stop stop-color="#ddd6fe" stop-opacity=".10"/>
+<stop offset="1" stop-color="#ddd6fe" stop-opacity="0"/>
 </radialGradient>
-<linearGradient id="spectrum">
-<stop stop-color="#fb7185"/>
-<stop offset=".45" stop-color="#bc85ff"/>
-<stop offset="1" stop-color="#46e7fb"/>
-</linearGradient>
+
 </defs>
-<rect width="360" height="220" fill="#090e20"/>
+<rect width="360" height="220" fill="#0a0a0a"/>
 <rect width="360" height="220" fill="url(#halo)"/>
 <rect width="360" height="220" fill="url(#grid)"/>
-<path d="M85 0V220 M275 0V220" stroke="#c4acff" fill="none" />
-<path d="M180 0V220" stroke="#edf3ff" fill="none" stroke-dasharray="12 12"/>
-<path d="M112 122L90 13H174L151 122Z" stroke="#ffcf7a" fill="url(#halo)" stroke-dasharray="5 6"/>
-<path d="M112 122L90 73H171L151 122Z" stroke="#ffcf7a" fill="#725637" />
+<path d="M85 0V220 M275 0V220" stroke="#c4b5fd" fill="none" />
+<path d="M180 0V220" stroke="#eef2ff" fill="none" stroke-dasharray="12 12"/>
+<path d="M112 122L90 13H174L151 122Z" stroke="#ddd6fe" fill="url(#halo)" stroke-dasharray="5 6"/>
+<path d="M112 122L90 73H171L151 122Z" stroke="#ddd6fe" fill="#38304e" />
 <g transform="translate(132 158)">
-<rect x="-23" y="-42" width="46" height="84" rx="13" stroke="#c4acff" fill="#141731"/>
-<path d="M-17 -15L-13 -28H13L17 -15Z M-17 16L-13 28H13L17 16Z" stroke="#ffcf7a" fill="#284460" />
-<path d="M-18 -37h9M9 -37h9" stroke="#edf3ff" fill="none" stroke-width="4"/>
-<path d="M-18 37h9M9 37h9" stroke="#ff849f" fill="none" stroke-width="3"/>
+<rect x="-23" y="-42" width="46" height="84" rx="13" stroke="#c4b5fd" fill="#17151f"/>
+<path d="M-17 -15L-13 -28H13L17 -15Z M-17 16L-13 28H13L17 16Z" stroke="#ddd6fe" fill="#38304e" />
+<path d="M-18 -37h9M9 -37h9" stroke="#eef2ff" fill="none" stroke-width="4"/>
+<path d="M-18 37h9M9 37h9" stroke="#c4b5fd" fill="none" stroke-width="3"/>
 </g>
 <g transform="rotate(180 226 60)">
 <g transform="translate(226 60)">
-<rect x="-23" y="-42" width="46" height="84" rx="13" stroke="#c4acff" fill="#141731"/>
-<path d="M-17 -15L-13 -28H13L17 -15Z M-17 16L-13 28H13L17 16Z" stroke="#ffcf7a" fill="#284460" />
-<path d="M-18 -37h9M9 -37h9" stroke="#edf3ff" fill="none" stroke-width="4"/>
-<path d="M-18 37h9M9 37h9" stroke="#ff849f" fill="none" stroke-width="3"/>
+<rect x="-23" y="-42" width="46" height="84" rx="13" stroke="#c4b5fd" fill="#17151f"/>
+<path d="M-17 -15L-13 -28H13L17 -15Z M-17 16L-13 28H13L17 16Z" stroke="#ddd6fe" fill="#38304e" />
+<path d="M-18 -37h9M9 -37h9" stroke="#eef2ff" fill="none" stroke-width="4"/>
+<path d="M-18 37h9M9 37h9" stroke="#c4b5fd" fill="none" stroke-width="3"/>
 </g>
 </g>
-<path d="M148 135H201L266 155H286" stroke="#c4acff" fill="none" />
-<path d="M148 135H201L266 155H286" stroke="#edf3ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
-<circle cx="148" cy="135" r="3" stroke="#ffcf7a" fill="#ffcf7a"/>
-<text x="309" y="151" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Light</text>
-<text x="309" y="168" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">sensor</text>
-<text x="43" y="31" text-anchor="middle" stroke="none" fill="#c4acff" font-family="monospace" font-weight="bold" font-size="13">High</text>
-<text x="43" y="91" text-anchor="middle" stroke="none" fill="#ffcf7a" font-family="monospace" font-weight="bold" font-size="13">Low</text>
-<path d="M65 27H98 M65 87H98" stroke="#edf3ff" fill="none" /></svg>
+<path d="M148 135H201L266 155H286" stroke="#c4b5fd" fill="none" />
+<path d="M148 135H201L266 155H286" stroke="#eef2ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<circle cx="148" cy="135" r="3" stroke="#ddd6fe" fill="#ddd6fe"/>
+<text x="309" y="151" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="monospace" font-weight="bold" font-size="13">Light</text>
+<text x="309" y="168" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="monospace" font-weight="bold" font-size="13">sensor</text>
+<text x="43" y="31" text-anchor="middle" stroke="none" fill="#c4b5fd" font-family="monospace" font-weight="bold" font-size="13">High</text>
+<text x="43" y="91" text-anchor="middle" stroke="none" fill="#ddd6fe" font-family="monospace" font-weight="bold" font-size="13">Low</text>
+<path d="M65 27H98 M65 87H98" stroke="#eef2ff" fill="none" /></svg>

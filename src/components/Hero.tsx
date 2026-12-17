@@ -62,8 +62,8 @@ export function Hero() {
           variants={headline}
           className="text-balance text-5xl font-semibold tracking-tighter text-white sm:text-7xl lg:text-8xl [text-shadow:0_2px_30px_rgba(0,0,0,0.6)]"
         >
-          <motion.span variants={headlineLine} className="block mb-4 text-4xl sm:text-6xl text-zinc-300 font-medium">
-            Embedded systems & Android
+          <motion.span variants={headlineLine} className="block mb-4 text-2xl sm:text-3xl lg:text-4xl text-zinc-300 font-medium">
+            Embedded Systems &amp; <span className="inline-block">Android ROM Porting</span>
           </motion.span>
           <motion.span variants={headlineLine} className="block text-starlight">
             Rishi Kiran P
@@ -113,7 +113,7 @@ export function Hero() {
 
       <motion.div
         style={{ opacity: scrollCueOpacity }}
-        className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-muted"
+        className="absolute bottom-8 left-1/2 z-10 hidden [@media(min-height:900px)]:flex -translate-x-1/2 flex-col items-center gap-2 text-muted"
       >
         <span className="text-[10px] font-medium uppercase tracking-[0.2em]">Scroll</span>
         <div className="h-8 w-px bg-gradient-to-b from-zinc-500 to-transparent" />
