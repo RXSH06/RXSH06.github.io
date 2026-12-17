@@ -1,23 +1,36 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Cpu, Wifi, Activity, Mic, MonitorPlay, CarFront, Tablet, Smartphone, ArrowUpRight } from "lucide-react";
+import { Cpu, Wifi, Activity, Mic, MonitorPlay, CarFront, Tablet, Smartphone, Bot, ArrowUpRight } from "lucide-react";
 import { EASE } from "@/lib/motion";
 
 export function Projects() {
-  // Wide and narrow cards alternate row by row (2+1, 1+2, 2+1) so the grid zig-zags.
   const projects = [
     {
-      id: "01",
-      title: "Vehicle Safety & Monitoring",
-      date: "Designed 2025",
-      desc: "IoT-enabled vehicle monitoring with automated safety features and real-time sensor alerts.",
-      tags: ["C++", "IoT", "Sensors", "Arduino"],
-      icon: <Activity className="w-8 h-8 text-zinc-400" />,
+      title: "Porting ROM for Redmi Note 10 Pro (sweet / sweetin)",
+      desc: "I built tools to package RXSH OS 4.0 and port MagicOS 10 to the Redmi Note 10 Pro, with patches for display brightness, 120 Hz refresh and camera compatibility.",
+      tags: ["RN10PRO", "RXSH OS", "MagicOS"],
+      icon: <Smartphone className="w-8 h-8 text-zinc-400" />,
       colSpan: "md:col-span-2",
+      repo: "RN10PRO",
     },
     {
-      id: "02",
+      title: "Porting ROM for Xiaomi Pad 6 (pipa)",
+      desc: "I paired HyperOS 3 from the Pad 6S Pro and an Android 16 MagicOS image with the Pad 6 hardware stack in two separate ports.",
+      tags: ["PIPA", "HyperOS", "MagicOS"],
+      icon: <Tablet className="w-8 h-8 text-zinc-400" />,
+      colSpan: "md:col-span-1",
+      repo: "PIPA",
+    },
+    {
+      title: "Sora Desktop Assistant",
+      desc: "Sora listens locally for a wake word on Ubuntu, then uses Gemini Live for real-time voice conversations. It asks before sending messages or deleting files.",
+      tags: ["Linux", "Python", "TypeScript", "Gemini Live"],
+      icon: <Bot className="w-8 h-8 text-zinc-400" />,
+      colSpan: "md:col-span-3",
+      repo: "sora-desktop-assistant",
+    },
+    {
       title: "Automatic High / Low Beam",
       desc: "A light sensor reads ambient light and oncoming headlights, and the controller switches between high and low beam automatically so other drivers aren't dazzled.",
       tags: ["Arduino", "LDR Sensor", "Relay", "Automotive"],
@@ -25,15 +38,13 @@ export function Projects() {
       colSpan: "md:col-span-1",
     },
     {
-      id: "03",
       title: "ESP32 Voice Assistant",
       desc: "ESP32-S3 voice assistant with on-device wake word, I2S mic and speaker — hands-free smart-home control via Home Assistant.",
       tags: ["ESP32-S3", "ESPHome", "I2S Audio", "Wake Word"],
       icon: <Mic className="w-8 h-8 text-zinc-400" />,
-      colSpan: "md:col-span-1",
+      colSpan: "md:col-span-2",
     },
     {
-      id: "04",
       title: "Screen-Synced Ambient Light",
       desc: "WLED on an ESP32 drives WS2812B LEDs behind the monitor while HyperHDR captures the screen edges and streams matching colours over Wi-Fi in real time.",
       tags: ["ESP32", "WLED", "HyperHDR", "WS2812B"],
@@ -41,7 +52,14 @@ export function Projects() {
       colSpan: "md:col-span-2",
     },
     {
-      id: "05",
+      title: "Vehicle Safety & Monitoring",
+      date: "Designed 2025",
+      desc: "IoT-enabled vehicle monitoring with automated safety features and real-time sensor alerts.",
+      tags: ["C++", "IoT", "Sensors", "Arduino"],
+      icon: <Activity className="w-8 h-8 text-zinc-400" />,
+      colSpan: "md:col-span-1",
+    },
+    {
       title: "Agriculture Modernization",
       date: "Designed 2025",
       desc: "Remote crop monitoring system preventing weather damage with real-time sensor tracking.",
@@ -50,31 +68,12 @@ export function Projects() {
       colSpan: "md:col-span-2",
     },
     {
-      id: "06",
       title: "Grey-water Detection",
       date: "Designed 2025",
       desc: "Arduino-based water quality monitoring with cloud notifications for treatment status.",
       tags: ["Arduino", "Sensors", "Cloud"],
       icon: <Wifi className="w-8 h-8 text-zinc-400" />,
       colSpan: "md:col-span-1",
-    },
-    {
-      id: "07",
-      title: "Xiaomi Pad 6 ROMs",
-      desc: "I paired HyperOS 3 from the Pad 6S Pro and an Android 16 MagicOS image with the Pad 6 hardware stack in two separate ports.",
-      tags: ["PIPA", "HyperOS", "MagicOS"],
-      icon: <Tablet className="w-8 h-8 text-zinc-400" />,
-      colSpan: "md:col-span-1",
-      repo: "PIPA",
-    },
-    {
-      id: "08",
-      title: "Redmi Note 10 Pro ROMs",
-      desc: "I built tools to package RXSH OS 4.0 and port MagicOS 10 to the Redmi Note 10 Pro, with patches for display brightness, 120 Hz refresh and camera compatibility.",
-      tags: ["RN10PRO", "RXSH OS", "MagicOS"],
-      icon: <Smartphone className="w-8 h-8 text-zinc-400" />,
-      colSpan: "md:col-span-2",
-      repo: "RN10PRO",
     },
   ];
 
@@ -108,7 +107,7 @@ export function Projects() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 auto-rows-[minmax(320px,auto)]">
           {projects.map((project, i) => (
             <motion.div
-              key={project.id}
+              key={project.title}
               initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
@@ -123,7 +122,7 @@ export function Projects() {
                     </span>
                   ))}
                 </div>
-                <span className="font-mono text-xs tracking-[0.25em] text-violet-200/60">{project.id}</span>
+                <span className="font-mono text-xs tracking-[0.25em] text-violet-200/60">{String(i + 1).padStart(2, "0")}</span>
               </div>
 
               <div className="z-10 mt-auto">
@@ -133,7 +132,7 @@ export function Projects() {
                       {project.icon}
                     </div>
                     <h3 className="text-2xl font-semibold text-white mb-2">{project.title}</h3>
-                    <p className="text-zinc-400 text-sm leading-relaxed max-w-md">{project.desc}</p>
+                    <p className="text-zinc-400 text-sm leading-relaxed max-w-2xl">{project.desc}</p>
                     {project.repo && (
                       <a
                         href={`https://github.com/RXSH06/${project.repo}`}

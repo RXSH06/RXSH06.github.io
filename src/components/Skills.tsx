@@ -86,7 +86,7 @@ export function Skills() {
             <div className="font-mono text-[11px] tracking-[0.25em] text-muted uppercase mt-3">Technologies</div>
           </div>
           <div className="panel rounded-2xl px-10 py-8 text-center">
-            <div className="text-5xl font-medium tracking-tight text-starlight">8+</div>
+            <div className="text-5xl font-medium tracking-tight text-starlight">9+</div>
             <div className="font-mono text-[11px] tracking-[0.25em] text-muted uppercase mt-3">Projects</div>
           </div>
           <div className="panel rounded-2xl px-10 py-8 text-center">
