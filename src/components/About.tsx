@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { Pause, Play, ArrowRight } from "lucide-react";
 import { projects } from "@/lib/projects";
 import { motion, useInView } from "framer-motion";
 import Image from "next/image";
@@ -24,33 +23,20 @@ function ProjectStories() {
     () => true,
   );
   const [index, setIndex] = useState(0);
-  const [manualPlay, setManualPlay] = useState<boolean | null>(null);
-  const playing = manualPlay ?? !reduced;
-  const next = () => setIndex(current => (current + 1) % projects.length);
-
   useEffect(() => {
-    if (!visible || !playing) return;
-    const timer = window.setTimeout(next, 8000);
+    if (!visible || reduced) return;
+    const timer = window.setTimeout(() => {
+      setIndex(current => (current + 1) % projects.length);
+    }, 8000);
     return () => window.clearTimeout(timer);
-  }, [index, playing, visible]);
+  }, [index, reduced, visible]);
 
   return (
     <div ref={container}>
-      <div className="mb-2 flex items-center gap-1 text-sm font-medium tracking-normal text-violet-200">
-        <span className="mr-auto">{projects[index].name}</span>
-        <button type="button" className="glass-chip grid size-10 place-items-center rounded-full hover:text-white"
-          aria-label={playing ? "Pause project stories" : "Play project stories"}
-          onClick={() => setManualPlay(!playing)}>
-          {playing ? <Pause size={16} /> : <Play size={16} />}
-        </button>
-        <button type="button" className="glass-chip grid size-10 place-items-center rounded-full hover:text-white"
-          aria-label="Next project story" onClick={next}>
-          <ArrowRight size={17} />
-        </button>
-      </div>
-      <div className="grid" aria-live={playing ? "off" : "polite"}>
+      <p className="mb-2 text-sm font-medium tracking-normal text-violet-200">{projects[index].name}</p>
+      <div className="grid" aria-live="off">
         {projects.map((project, i) => (
-          <p key={project.diagram} aria-hidden={index !== i}
+          <p key={project.name} aria-hidden={index !== i}
             className={`col-start-1 row-start-1 motion-safe:transition-opacity motion-safe:duration-500 ${index === i ? "opacity-100" : "pointer-events-none select-none opacity-0"}`}>
             {project.story}
           </p>
@@ -126,7 +112,7 @@ export function About() {
                 I graduated from <strong className="text-zinc-200 font-semibold">BMS Institute of Technology & Management</strong> and now work as a <strong className="text-zinc-200 font-semibold">Project Associate at IISc</strong>, where I develop sensor systems.
               </p>
               <p>
-                I use Arduino and ESP32 boards to monitor crops and water quality, test vehicle safety features, and sync LEDs with my screen. I also port Android ROMs and build voice assistants for Linux and home automation. In robotics, I use C++ and Python to help robots recognize faces and respond to spoken commands.
+                I work with Raspberry Pi, ESP32, NodeMCU, and Nordic Semiconductor chips to build connected devices. My projects range from monitoring water quality to syncing LEDs with my screen. I also port Android ROMs, build voice assistants, and use C++ and Python to help robots recognize faces and respond to speech.
               </p>
 
               <div className="flex flex-wrap gap-2 mt-4">

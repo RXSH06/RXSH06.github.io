@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<title>An I2S microphone and speaker connect to an ESP32-S3 running ESPHome for Home Assistant.</title>
+<defs>
+
+<radialGradient id="halo">
+<stop stop-color="#ddd6fe" stop-opacity=".15"/>
+<stop offset="1" stop-color="#ddd6fe" stop-opacity="0"/>
+</radialGradient>
+
+</defs>
+
+<rect width="360" height="220" fill="url(#halo)"/>
+
+<rect x="119" y="24" width="122" height="169" rx="9" stroke="#c4b5fd" fill="#14121d"/>
+<path d="M152 56V34h9v15h10V34h10v15h10V34h10v22" stroke="#c4b5fd" fill="none" />
+<path d="M168 78v48 M142 90h76" stroke="#c4b5fd" fill="none" />
+<path d="M174 78v48 M142 96h76" stroke="#c4b5fd" fill="none" />
+<path d="M180 78v48 M142 102h76" stroke="#c4b5fd" fill="none" />
+<path d="M186 78v48 M142 108h76" stroke="#c4b5fd" fill="none" />
+<path d="M192 78v48 M142 114h76" stroke="#c4b5fd" fill="none" />
+<rect x="148" y="84" width="64" height="36" rx="5" stroke="#c4b5fd" fill="#14121d"/>
+<text x="180" y="106" text-anchor="middle" stroke="none" fill="#ddd6fe" font-family="system-ui,sans-serif" font-weight="600" font-size="12">ESP32</text>
+<text x="180" y="149" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="system-ui,sans-serif" font-weight="600" font-size="13">ESPHome</text>
+<rect x="164" y="167" width="32" height="24" rx="3" stroke="#eef2ff" fill="#14121d"/>
+<path d="M55 102H143M217 102H284" stroke="#c4b5fd" fill="none" />
+<path d="M55 102H143M217 102H284" stroke="#eef2ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<circle cx="129" cy="38" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="52" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="66" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="80" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="94" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="108" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="122" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="136" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="150" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="164" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="129" cy="178" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="38" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="52" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="66" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="80" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="94" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="108" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="122" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="136" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="150" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="164" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<circle cx="231" cy="178" r="2" stroke="#c4b5fd" fill="#c4b5fd"/>
+<path d="M27 98v6" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M32 83v36" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M37 77v48" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M42 81v40" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M47 92v18" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M52 96v10" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M57 94v14" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M62 97v8" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M67 93v16" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M72 95v12" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M77 92v18" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<path d="M82 81v40" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+<text x="55" y="148" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="system-ui,sans-serif" font-weight="600" font-size="13">I2S mic</text>
+<circle cx="309" cy="101" r="26" stroke="#c4b5fd" fill="#14121d"/>
+<circle cx="309" cy="101" r="16" stroke="#c4b5fd" fill="#14121d"/>
+<circle cx="309" cy="101" r="7" stroke="#c4b5fd" fill="#ddd6fe"/>
+<text x="307" y="148" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="system-ui,sans-serif" font-weight="600" font-size="13">Speaker</text>
+<circle cx="302" cy="47" r="3" stroke="#c4b5fd" fill="#ddd6fe"/>
+<path d="M296 41q6 -6 12 0" stroke="#c4b5fd" fill="none" />
+<path d="M290 35q12 -12 24 0" stroke="#c4b5fd" fill="none" />
+<path d="M284 29q18 -18 36 0" stroke="#c4b5fd" fill="none" />
+<text x="302" y="68" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="system-ui,sans-serif" font-weight="600" font-size="13">Home</text></svg>

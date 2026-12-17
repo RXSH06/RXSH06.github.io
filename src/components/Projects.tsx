@@ -52,8 +52,8 @@ export function Projects() {
                 <span lang="ja">{project.japanese}</span> · {project.meaning}
               </p>
               <p className="mt-3 min-h-12 font-medium text-zinc-200">{project.title}</p>
-              <figure className="my-4 overflow-hidden rounded-2xl border border-violet-300/20">
-                <Image src={`/diagrams/${project.diagram}.svg`} width={360} height={220}
+              <figure className="my-4 bg-[radial-gradient(ellipse_at_center,rgba(139,92,246,0.10),transparent_72%)]">
+                <Image src={project.diagram} width={360} height={220}
                   alt={project.alt} className="w-full" unoptimized />
               </figure>
               <p className="mb-5 text-sm leading-relaxed text-zinc-300">{project.desc}</p>

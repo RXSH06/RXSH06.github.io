@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<title>Vehicle sensors report to an Arduino that triggers safety alerts.</title>
+<defs>
+
+<radialGradient id="halo">
+<stop stop-color="#ddd6fe" stop-opacity=".15"/>
+<stop offset="1" stop-color="#ddd6fe" stop-opacity="0"/>
+</radialGradient>
+
+</defs>
+
+<rect width="360" height="220" fill="url(#halo)"/>
+
+<circle cx="170" cy="110" r="57" stroke="#514866" fill="none"/>
+<circle cx="170" cy="110" r="77" stroke="#514866" fill="none"/>
+<circle cx="170" cy="110" r="94" stroke="#514866" fill="none"/>
+<path d="M170 110L202 22Q255 42 263 99Z" stroke="#c4b5fd" fill="url(#halo)" />
+<g transform="translate(170 110)">
+<rect x="-23" y="-42" width="46" height="84" rx="13" stroke="#c4b5fd" fill="#14121d"/>
+<path d="M-17 -15L-13 -28H13L17 -15Z M-17 16L-13 28H13L17 16Z" stroke="#c4b5fd" fill="#38304e" />
+<path d="M-18 -37h9M9 -37h9" stroke="#eef2ff" fill="none" stroke-width="4"/>
+<path d="M-18 37h9M9 37h9" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+</g>
+<path d="M42 86v48 M16 98h76" stroke="#c4b5fd" fill="none" />
+<path d="M48 86v48 M16 104h76" stroke="#c4b5fd" fill="none" />
+<path d="M54 86v48 M16 110h76" stroke="#c4b5fd" fill="none" />
+<path d="M60 86v48 M16 116h76" stroke="#c4b5fd" fill="none" />
+<path d="M66 86v48 M16 122h76" stroke="#c4b5fd" fill="none" />
+<rect x="22" y="92" width="64" height="36" rx="5" stroke="#c4b5fd" fill="#14121d"/>
+<text x="54" y="114" text-anchor="middle" stroke="none" fill="#ddd6fe" font-family="system-ui,sans-serif" font-weight="600" font-size="12">Arduino</text>
+<path d="M92 110H145M194 110H268L294 84 M170 67V39H102" stroke="#c4b5fd" fill="none" />
+<path d="M92 110H145M194 110H268L294 84 M170 67V39H102" stroke="#eef2ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<text x="63" y="43" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="system-ui,sans-serif" font-weight="600" font-size="13">Sensors</text>
+<path d="M303 44L333 96H273Z" stroke="#c4b5fd" fill="#14121d" />
+<text x="303" y="84" text-anchor="middle" stroke="none" fill="#ddd6fe" font-family="system-ui,sans-serif" font-weight="600" font-size="25">!</text>
+<text x="303" y="120" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="system-ui,sans-serif" font-weight="600" font-size="13">Alert</text>
+<circle cx="229" cy="63" r="5" stroke="#c4b5fd" fill="#ddd6fe"/></svg>

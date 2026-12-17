@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rishi Kiran P | Embedded Systems & Android ROM Porting",
+  title: "Rishi Kiran P | Embedded Systems Developer",
   description: "Portfolio of Rishi Kiran P, featuring embedded systems, Android ROM ports, voice assistants, and robotics.",
 };
 

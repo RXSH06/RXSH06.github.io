@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<title>A light sensor triggers the switch from high to low beam when headlights approach.</title>
+<defs>
+
+<radialGradient id="halo">
+<stop stop-color="#ddd6fe" stop-opacity=".15"/>
+<stop offset="1" stop-color="#ddd6fe" stop-opacity="0"/>
+</radialGradient>
+
+</defs>
+
+<rect width="360" height="220" fill="url(#halo)"/>
+
+<path d="M85 0V220 M275 0V220" stroke="#c4b5fd" fill="none" />
+<path d="M180 0V220" stroke="#eef2ff" fill="none" stroke-dasharray="12 12"/>
+<path d="M112 122L90 13H174L151 122Z" stroke="#c4b5fd" fill="url(#halo)" stroke-dasharray="5 6"/>
+<path d="M112 122L90 73H171L151 122Z" stroke="#c4b5fd" fill="#38304e" />
+<g transform="translate(132 158)">
+<rect x="-23" y="-42" width="46" height="84" rx="13" stroke="#c4b5fd" fill="#14121d"/>
+<path d="M-17 -15L-13 -28H13L17 -15Z M-17 16L-13 28H13L17 16Z" stroke="#c4b5fd" fill="#38304e" />
+<path d="M-18 -37h9M9 -37h9" stroke="#eef2ff" fill="none" stroke-width="4"/>
+<path d="M-18 37h9M9 37h9" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+</g>
+<g transform="rotate(180 226 60)">
+<g transform="translate(226 60)">
+<rect x="-23" y="-42" width="46" height="84" rx="13" stroke="#c4b5fd" fill="#14121d"/>
+<path d="M-17 -15L-13 -28H13L17 -15Z M-17 16L-13 28H13L17 16Z" stroke="#c4b5fd" fill="#38304e" />
+<path d="M-18 -37h9M9 -37h9" stroke="#eef2ff" fill="none" stroke-width="4"/>
+<path d="M-18 37h9M9 37h9" stroke="#c4b5fd" fill="none" stroke-width="3"/>
+</g>
+</g>
+<path d="M148 135H201L266 155H286" stroke="#c4b5fd" fill="none" />
+<path d="M148 135H201L266 155H286" stroke="#eef2ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<circle cx="148" cy="135" r="3" stroke="#c4b5fd" fill="#ddd6fe"/>
+<text x="309" y="151" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="system-ui,sans-serif" font-weight="600" font-size="13">Light</text>
+<text x="309" y="168" text-anchor="middle" stroke="none" fill="#eef2ff" font-family="system-ui,sans-serif" font-weight="600" font-size="13">sensor</text>
+<text x="43" y="31" text-anchor="middle" stroke="none" fill="#c4b5fd" font-family="system-ui,sans-serif" font-weight="600" font-size="13">High</text>
+<text x="43" y="91" text-anchor="middle" stroke="none" fill="#ddd6fe" font-family="system-ui,sans-serif" font-weight="600" font-size="13">Low</text>
+<path d="M65 27H98 M65 87H98" stroke="#eef2ff" fill="none" /></svg>

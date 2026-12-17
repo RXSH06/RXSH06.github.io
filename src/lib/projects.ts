@@ -1,10 +1,20 @@
+import beamDiagram from "@/diagrams/beam.svg";
+import carDiagram from "@/diagrams/car.svg";
+import cropDiagram from "@/diagrams/crop.svg";
+import lightDiagram from "@/diagrams/light.svg";
+import pipaDiagram from "@/diagrams/pipa.svg";
+import soraDiagram from "@/diagrams/sora.svg";
+import sweetDiagram from "@/diagrams/sweet.svg";
+import voiceDiagram from "@/diagrams/voice.svg";
+import waterDiagram from "@/diagrams/water.svg";
+
 export const projects = [
   {
     name: "Ishoku · sweet",
     story: "I patched the Redmi Note 10 Pro display so the brightness slider controls the panel correctly.",
     japanese: "移植",
     meaning: "Software porting",
-    diagram: "sweet",
+    diagram: sweetDiagram,
     alt: "RXSH OS or MagicOS is patched for the Redmi display and camera.",
     title: "Redmi Note 10 Pro ROM ports (sweet / sweetin)",
     desc: "I built tools to package RXSH OS 4.0 and port MagicOS 10 to the Redmi Note 10 Pro, with patches for display brightness, 120 Hz refresh and camera compatibility.",
@@ -16,7 +26,7 @@ export const projects = [
     story: "I paired the Xiaomi Pad 6 hardware with two different Android systems, HyperOS and MagicOS.",
     japanese: "移植",
     meaning: "Software porting",
-    diagram: "pipa",
+    diagram: pipaDiagram,
     alt: "HyperOS or MagicOS userspace sits above the Pad 6 vendor and boot layers.",
     title: "Xiaomi Pad 6 ROM ports (pipa)",
     desc: "I paired HyperOS 3 from the Pad 6S Pro and an Android 16 MagicOS image with the Pad 6 hardware stack in two separate ports.",
@@ -28,7 +38,7 @@ export const projects = [
     story: "I built Sora to listen for a wake word locally before starting a voice conversation on Ubuntu.",
     japanese: "対話",
     meaning: "Dialogue",
-    diagram: "sora",
+    diagram: soraDiagram,
     alt: "A local wake word starts a two-way audio session with Gemini Live on Ubuntu.",
     title: "Sora Desktop Assistant",
     desc: "Sora listens locally for a wake word on Ubuntu, then uses Gemini Live for real-time voice conversations. It asks before sending messages or deleting files.",
@@ -40,7 +50,7 @@ export const projects = [
     story: "I used a light sensor to dip the headlights automatically when another car approaches.",
     japanese: "調光",
     meaning: "Light control",
-    diagram: "beam",
+    diagram: beamDiagram,
     alt: "A light sensor triggers the switch from high to low beam when headlights approach.",
     title: "Automatic High / Low Beam",
     desc: "A light sensor reads ambient light and oncoming headlights, and the controller switches between high and low beam automatically so other drivers aren't dazzled.",
@@ -51,7 +61,7 @@ export const projects = [
     story: "I connected a microphone and speaker to an ESP32 so I could control my home by voice.",
     japanese: "声",
     meaning: "Voice",
-    diagram: "voice",
+    diagram: voiceDiagram,
     alt: "An I2S microphone and speaker connect to an ESP32-S3 running ESPHome for Home Assistant.",
     title: "ESP32 Voice Assistant",
     desc: "ESP32-S3 voice assistant with on-device wake word, I2S mic and speaker — hands-free smart-home control via Home Assistant.",
@@ -62,7 +72,7 @@ export const projects = [
     story: "I made the LEDs behind my monitor follow the colors at the edges of the screen.",
     japanese: "彩り",
     meaning: "Color",
-    diagram: "light",
+    diagram: lightDiagram,
     alt: "HyperHDR samples screen edges and sends colors over Wi-Fi to an ESP32 LED strip.",
     title: "Screen-Synced Ambient Light",
     desc: "WLED on an ESP32 drives WS2812B LEDs behind the monitor while HyperHDR captures the screen edges and streams matching colours over Wi-Fi in real time.",
@@ -70,10 +80,10 @@ export const projects = [
   },
   {
     name: "Mimamori",
-    story: "I connected vehicle sensors to an Arduino to send alerts as conditions change.",
+    story: "I built a vehicle monitoring system that sends alerts when sensor readings change.",
     japanese: "見守り",
     meaning: "Watching over",
-    diagram: "car",
+    diagram: carDiagram,
     alt: "Vehicle sensors report to an Arduino that triggers safety alerts.",
     title: "Vehicle Safety & Monitoring",
     date: "Designed 2025",
@@ -85,7 +95,7 @@ export const projects = [
     story: "I built a way to check field conditions remotely using readings from crop sensors.",
     japanese: "栽培",
     meaning: "Cultivation",
-    diagram: "crop",
+    diagram: cropDiagram,
     alt: "Field sensors relay crop conditions to a remote monitor.",
     title: "Remote Crop Monitoring",
     date: "Designed 2025",
@@ -94,10 +104,10 @@ export const projects = [
   },
   {
     name: "Suishitsu",
-    story: "I connected a water quality probe to an Arduino to track greywater treatment remotely.",
+    story: "I use a water quality probe to track greywater treatment remotely.",
     japanese: "水質",
     meaning: "Water quality",
-    diagram: "water",
+    diagram: waterDiagram,
     alt: "A water probe feeds an Arduino that reports treatment status to the cloud.",
     title: "Greywater Monitoring",
     date: "Designed 2025",

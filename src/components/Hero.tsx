@@ -63,7 +63,7 @@ export function Hero() {
           className="text-balance text-5xl font-semibold tracking-tighter text-white sm:text-7xl lg:text-8xl [text-shadow:0_2px_30px_rgba(0,0,0,0.6)]"
         >
           <motion.span variants={headlineLine} className="block mb-4 text-2xl sm:text-3xl lg:text-4xl text-zinc-300 font-medium">
-            Embedded Systems &amp; <span className="inline-block">Android ROM Porting</span>
+            Embedded Systems Developer
           </motion.span>
           <motion.span variants={headlineLine} className="block text-starlight">
             Rishi Kiran P
@@ -73,9 +73,9 @@ export function Hero() {
 
         <motion.p
           {...fadeIn(0.4)}
-          className="mt-8 max-w-2xl text-lg text-zinc-300 leading-relaxed [text-shadow:0_1px_16px_rgba(0,0,0,0.8)]"
+          className="mt-8 max-w-2xl text-balance text-xl text-zinc-300 leading-relaxed [text-shadow:0_1px_16px_rgba(0,0,0,0.8)]"
         >
-          I build sensor systems at IISc. In my own projects, I port Android ROMs, experiment with voice assistants, and program microcontrollers.
+          From circuit boards to custom Android ROMs
         </motion.p>
 
         <motion.div {...fadeIn(0.5)} className="mt-10 flex flex-col sm:flex-row items-center gap-4">
