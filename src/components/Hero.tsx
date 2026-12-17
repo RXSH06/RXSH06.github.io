@@ -62,7 +62,7 @@ export function Hero() {
           variants={headline}
           className="text-balance text-5xl font-semibold tracking-tighter text-white sm:text-7xl lg:text-8xl [text-shadow:0_2px_30px_rgba(0,0,0,0.6)]"
         >
-          <motion.span variants={headlineLine} className="block mb-4 text-2xl sm:text-3xl lg:text-4xl text-zinc-300 font-medium">
+          <motion.span variants={headlineLine} className="block mb-4 text-[clamp(1rem,5.4vw,1.5rem)] sm:text-3xl lg:text-4xl tracking-normal [word-spacing:0.12em] text-zinc-300 font-medium">
             Embedded Systems Developer
           </motion.span>
           <motion.span variants={headlineLine} className="block text-starlight">
