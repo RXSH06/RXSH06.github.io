@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<title>HyperHDR samples screen edges and sends colors over Wi-Fi to an ESP32 LED strip.</title>
+<defs>
+<pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+<path d="M15 0H0V15" stroke="#acaaff" opacity=".10" stroke-width="1"/>
+</pattern>
+<radialGradient id="halo">
+<stop stop-color="#ff9fcf" stop-opacity=".16"/>
+<stop offset="1" stop-color="#ff9fcf" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="spectrum">
+<stop stop-color="#fb7185"/>
+<stop offset=".45" stop-color="#bc85ff"/>
+<stop offset="1" stop-color="#46e7fb"/>
+</linearGradient>
+</defs>
+<rect width="360" height="220" fill="#090e20"/>
+<rect width="360" height="220" fill="url(#halo)"/>
+<rect width="360" height="220" fill="url(#grid)"/>
+<rect x="53" y="31" width="254" height="114" rx="6" stroke="#edf3ff" fill="#141731"/>
+<rect x="61" y="39" width="238" height="98" rx="2" stroke="none" fill="url(#spectrum)"/>
+<path d="M61 137V105L114 68L170 111L232 59L299 106V137Z" stroke="none" fill="#35265e" />
+<circle cx="170" cy="68" r="15" stroke="#edf3ff" fill="#edf3ff"/>
+<path d="M165 146V160H195V146 M144 162H216" stroke="#edf3ff" fill="none" />
+<rect x="37" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="49" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="61" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="73" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="85" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="97" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="109" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="121" y="16" width="7" height="6" rx="2" stroke="none" fill="#c4acff"/>
+<rect x="133" y="16" width="7" height="6" rx="2" stroke="none" fill="#c4acff"/>
+<rect x="145" y="16" width="7" height="6" rx="2" stroke="none" fill="#c4acff"/>
+<rect x="157" y="16" width="7" height="6" rx="2" stroke="none" fill="#c4acff"/>
+<rect x="169" y="16" width="7" height="6" rx="2" stroke="none" fill="#c4acff"/>
+<rect x="181" y="16" width="7" height="6" rx="2" stroke="none" fill="#c4acff"/>
+<rect x="193" y="16" width="7" height="6" rx="2" stroke="none" fill="#c4acff"/>
+<rect x="205" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff9fcf"/>
+<rect x="217" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff9fcf"/>
+<rect x="229" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff9fcf"/>
+<rect x="241" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff9fcf"/>
+<rect x="253" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff9fcf"/>
+<rect x="265" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff9fcf"/>
+<rect x="277" y="16" width="7" height="6" rx="2" stroke="none" fill="#ff9fcf"/>
+<rect x="289" y="16" width="7" height="6" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="301" y="16" width="7" height="6" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="313" y="16" width="7" height="6" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="16" width="7" height="6" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="37" y="30" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="42" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="54" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="66" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="78" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="90" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="102" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="114" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="126" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="138" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="37" y="150" width="7" height="7" rx="2" stroke="none" fill="#ff8eaa"/>
+<rect x="325" y="30" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="42" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="54" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="66" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="78" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="90" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="102" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="114" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="126" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="138" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<rect x="325" y="150" width="7" height="7" rx="2" stroke="none" fill="#64e5ff"/>
+<text x="91" y="194" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">HyperHDR</text>
+<path d="M130 190H158 M202 190H231 M293 190H328V157" stroke="#c4acff" fill="none" />
+<path d="M130 190H158 M202 190H231 M293 190H328V157" stroke="#edf3ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<circle cx="180" cy="199" r="3" stroke="#ff9fcf" fill="#ff9fcf"/>
+<path d="M174 193q6 -6 12 0" stroke="#ff9fcf" fill="none" />
+<path d="M168 187q12 -12 24 0" stroke="#ff9fcf" fill="none" />
+<path d="M162 181q18 -18 36 0" stroke="#ff9fcf" fill="none" />
+<text x="263" y="194" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">WLED</text></svg>

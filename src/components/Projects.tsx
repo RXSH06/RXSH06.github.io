@@ -1,76 +1,104 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, Activity, AudioLines, Bell, CarFront, Cloud, Cpu, Droplet, House, Layers, Lightbulb, Mic, MonitorPlay, Smartphone, Sprout, Sun, Tablet, Wifi, Wrench } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 import { EASE } from "@/lib/motion";
 
 export function Projects() {
   const projects = [
     {
-      name: "Akatsuki",
-      title: "Porting ROM for Redmi Note 10 Pro (sweet / sweetin)",
-      flow: [{ icon: Layers, label: "Donor OS" }, { icon: Wrench, label: "Patches" }, { icon: Smartphone, label: "Redmi" }],
+      name: "Ishoku · sweet",
+      japanese: "移植",
+      meaning: "Software porting",
+      diagram: "sweet",
+      alt: "RXSH OS or MagicOS is patched for the Redmi display and camera.",
+      title: "Redmi Note 10 Pro ROM ports (sweet / sweetin)",
       desc: "I built tools to package RXSH OS 4.0 and port MagicOS 10 to the Redmi Note 10 Pro, with patches for display brightness, 120 Hz refresh and camera compatibility.",
       tags: ["RN10PRO", "RXSH OS", "MagicOS"],
       repo: "RN10PRO",
     },
     {
-      name: "Tsukimi",
-      title: "Porting ROM for Xiaomi Pad 6 (pipa)",
-      flow: [{ icon: Layers, label: "Donor OS" }, { icon: Cpu, label: "Hardware" }, { icon: Tablet, label: "Pad 6" }],
+      name: "Ishoku · pipa",
+      japanese: "移植",
+      meaning: "Software porting",
+      diagram: "pipa",
+      alt: "HyperOS or MagicOS userspace sits above the Pad 6 vendor and boot layers.",
+      title: "Xiaomi Pad 6 ROM ports (pipa)",
       desc: "I paired HyperOS 3 from the Pad 6S Pro and an Android 16 MagicOS image with the Pad 6 hardware stack in two separate ports.",
       tags: ["PIPA", "HyperOS", "MagicOS"],
       repo: "PIPA",
     },
     {
-      name: "Sora",
-      title: "Desktop Assistant",
-      flow: [{ icon: Mic, label: "Wake word" }, { icon: AudioLines, label: "Gemini Live" }, { icon: MonitorPlay, label: "Ubuntu" }],
+      name: "Taiwa",
+      japanese: "対話",
+      meaning: "Dialogue",
+      diagram: "sora",
+      alt: "A local wake word starts a two-way audio session with Gemini Live on Ubuntu.",
+      title: "Sora Desktop Assistant",
       desc: "Sora listens locally for a wake word on Ubuntu, then uses Gemini Live for real-time voice conversations. It asks before sending messages or deleting files.",
       tags: ["Linux", "Python", "TypeScript", "Gemini Live"],
       repo: "sora-desktop-assistant",
     },
     {
-      name: "Hotaru",
+      name: "Chōkō",
+      japanese: "調光",
+      meaning: "Light control",
+      diagram: "beam",
+      alt: "A light sensor triggers the switch from high to low beam when headlights approach.",
       title: "Automatic High / Low Beam",
-      flow: [{ icon: Sun, label: "Light" }, { icon: Cpu, label: "Arduino" }, { icon: CarFront, label: "Beams" }],
       desc: "A light sensor reads ambient light and oncoming headlights, and the controller switches between high and low beam automatically so other drivers aren't dazzled.",
       tags: ["Arduino", "LDR Sensor", "Relay", "Automotive"],
     },
     {
       name: "Koe",
+      japanese: "声",
+      meaning: "Voice",
+      diagram: "voice",
+      alt: "An I2S microphone and speaker connect to an ESP32-S3 running ESPHome for Home Assistant.",
       title: "ESP32 Voice Assistant",
-      flow: [{ icon: Mic, label: "Voice" }, { icon: Cpu, label: "ESP32" }, { icon: House, label: "Home" }],
       desc: "ESP32-S3 voice assistant with on-device wake word, I2S mic and speaker — hands-free smart-home control via Home Assistant.",
       tags: ["ESP32-S3", "ESPHome", "I2S Audio", "Wake Word"],
     },
     {
-      name: "Niji",
+      name: "Irodori",
+      japanese: "彩り",
+      meaning: "Color",
+      diagram: "light",
+      alt: "HyperHDR samples screen edges and sends colors over Wi-Fi to an ESP32 LED strip.",
       title: "Screen-Synced Ambient Light",
-      flow: [{ icon: MonitorPlay, label: "Screen" }, { icon: Wifi, label: "WLED" }, { icon: Lightbulb, label: "LEDs" }],
       desc: "WLED on an ESP32 drives WS2812B LEDs behind the monitor while HyperHDR captures the screen edges and streams matching colours over Wi-Fi in real time.",
       tags: ["ESP32", "WLED", "HyperHDR", "WS2812B"],
     },
     {
-      name: "Mamori",
+      name: "Mimamori",
+      japanese: "見守り",
+      meaning: "Watching over",
+      diagram: "car",
+      alt: "Vehicle sensors report to an Arduino that triggers safety alerts.",
       title: "Vehicle Safety & Monitoring",
-      flow: [{ icon: CarFront, label: "Vehicle" }, { icon: Activity, label: "Sensors" }, { icon: Bell, label: "Alerts" }],
       date: "Designed 2025",
       desc: "IoT-enabled vehicle monitoring with automated safety features and real-time sensor alerts.",
       tags: ["C++", "IoT", "Sensors", "Arduino"],
     },
     {
-      name: "Minori",
+      name: "Saibai",
+      japanese: "栽培",
+      meaning: "Cultivation",
+      diagram: "crop",
+      alt: "Field sensors relay crop conditions to a remote monitor.",
       title: "Remote Crop Monitoring",
-      flow: [{ icon: Sprout, label: "Crops" }, { icon: Cpu, label: "Sensors" }, { icon: MonitorPlay, label: "Monitor" }],
       date: "Designed 2025",
       desc: "Remote crop monitoring system preventing weather damage with real-time sensor tracking.",
       tags: ["IoT", "Sensors", "Arduino", "Remote"],
     },
     {
-      name: "Shizuku",
+      name: "Suishitsu",
+      japanese: "水質",
+      meaning: "Water quality",
+      diagram: "water",
+      alt: "A water probe feeds an Arduino that reports treatment status to the cloud.",
       title: "Greywater Monitoring",
-      flow: [{ icon: Droplet, label: "Water" }, { icon: Cpu, label: "Arduino" }, { icon: Cloud, label: "Cloud" }],
       date: "Designed 2025",
       desc: "Arduino-based water quality monitoring with cloud notifications for treatment status.",
       tags: ["Arduino", "Sensors", "Cloud"],
@@ -118,24 +146,13 @@ export function Projects() {
                 <h3 className="text-3xl font-semibold tracking-tight text-starlight">{project.name}</h3>
                 <span className="font-mono text-xs tracking-widest text-muted">{String(i + 1).padStart(2, "0")}</span>
               </div>
-              <p className="mt-2 min-h-12 font-medium text-zinc-200">{project.title}</p>
-              <figure
-                aria-label={project.flow.map(step => step.label).join(" → ")}
-                className="my-5 grid grid-cols-3 rounded-2xl border border-violet-300/15 bg-indigo-950/25 py-5 [background-image:radial-gradient(#a5b4fc20_1px,transparent_1px)] [background-size:12px_12px]"
-              >
-                {project.flow.map(({ icon: Icon, label }, index) => (
-                  <div key={label} className="relative flex flex-col items-center gap-2">
-                    {index < 2 && (
-                      <svg aria-hidden="true" viewBox="0 0 40 10" className="absolute left-full top-5 w-[38%] -translate-x-1/2 -translate-y-1/2 text-violet-300" fill="none" stroke="currentColor" strokeWidth="1.7">
-                        <path d="M0 5H38M32 1L38 5L32 9" />
-                      </svg>
-                    )}
-                    <span className="grid size-10 place-items-center rounded-xl border border-violet-300/30 bg-[#17162c] text-violet-200">
-                      <Icon size={21} aria-hidden="true" />
-                    </span>
-                    <span className="text-[11px] font-medium text-zinc-200">{label}</span>
-                  </div>
-                ))}
+              <p className="mt-1 text-sm text-violet-200">
+                <span lang="ja">{project.japanese}</span> · {project.meaning}
+              </p>
+              <p className="mt-3 min-h-12 font-medium text-zinc-200">{project.title}</p>
+              <figure className="my-4 overflow-hidden rounded-2xl border border-violet-300/20">
+                <Image src={`/diagrams/${project.diagram}.svg`} width={360} height={220}
+                  alt={project.alt} className="w-full" unoptimized />
               </figure>
               <p className="mb-5 text-sm leading-relaxed text-zinc-300">{project.desc}</p>
               <div className="mt-auto flex flex-wrap gap-2">

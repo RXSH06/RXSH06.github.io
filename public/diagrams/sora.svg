@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<title>A local wake word starts a two-way audio session with Gemini Live on Ubuntu.</title>
+<defs>
+<pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+<path d="M15 0H0V15" stroke="#acaaff" opacity=".10" stroke-width="1"/>
+</pattern>
+<radialGradient id="halo">
+<stop stop-color="#63efcc" stop-opacity=".16"/>
+<stop offset="1" stop-color="#63efcc" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="spectrum">
+<stop stop-color="#fb7185"/>
+<stop offset=".45" stop-color="#bc85ff"/>
+<stop offset="1" stop-color="#46e7fb"/>
+</linearGradient>
+</defs>
+<rect width="360" height="220" fill="#090e20"/>
+<rect width="360" height="220" fill="url(#halo)"/>
+<rect width="360" height="220" fill="url(#grid)"/>
+<rect x="101" y="20" width="158" height="119" rx="10" stroke="#c4acff" fill="#141731"/>
+<path d="M102 40H258 M180 140V156 M149 156H211" stroke="#c4acff" fill="none" />
+<circle cx="113" cy="30" r="3" stroke="#63efcc" fill="#63efcc"/>
+<circle cx="124" cy="30" r="3" stroke="#c4acff" fill="#c4acff"/>
+<text x="184" y="34" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="11">Ubuntu</text>
+<circle cx="180" cy="86" r="26" stroke="#c4acff" fill="none"/>
+<circle cx="180" cy="86" r="35" stroke="#63efcc" fill="none"/>
+<circle cx="180" cy="86" r="42" stroke="#c4acff" fill="none"/>
+<path d="M160 83v6" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M165 68v36" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M170 62v48" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M175 66v40" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M180 77v18" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M185 81v10" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M190 79v14" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M195 82v8" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M200 78v16" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M13 88v6" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M18 73v36" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M23 67v48" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M28 71v40" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M33 82v18" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M38 86v10" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M43 84v14" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M48 87v8" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M53 83v16" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M58 85v12" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M63 82v18" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M68 71v40" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M73 66v50" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M78 72v38" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M83 87v8" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M278 88v6" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M283 73v36" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M288 67v48" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M293 71v40" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M298 82v18" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M303 86v10" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M308 84v14" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M313 87v8" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M318 83v16" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M323 85v12" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M328 82v18" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M333 71v40" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M338 66v50" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M343 72v38" stroke="#63efcc" fill="none" stroke-width="3"/>
+<path d="M83 90H134M226 90H275 M63 144V186H120 M240 186H298V144" stroke="#c4acff" fill="none" />
+<path d="M83 90H134M226 90H275 M63 144V186H120 M240 186H298V144" stroke="#edf3ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<text x="52" y="136" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Wake word</text>
+<text x="306" y="136" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Reply</text>
+<rect x="120" y="171" width="120" height="30" rx="5" stroke="#63efcc" fill="#141731"/>
+<text x="180" y="191" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Gemini Live</text></svg>

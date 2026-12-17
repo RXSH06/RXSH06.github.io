@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<title>A water probe feeds an Arduino that reports treatment status to the cloud.</title>
+<defs>
+<pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+<path d="M15 0H0V15" stroke="#acaaff" opacity=".10" stroke-width="1"/>
+</pattern>
+<radialGradient id="halo">
+<stop stop-color="#74dffc" stop-opacity=".16"/>
+<stop offset="1" stop-color="#74dffc" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="spectrum">
+<stop stop-color="#fb7185"/>
+<stop offset=".45" stop-color="#bc85ff"/>
+<stop offset="1" stop-color="#46e7fb"/>
+</linearGradient>
+</defs>
+<rect width="360" height="220" fill="#090e20"/>
+<rect width="360" height="220" fill="url(#halo)"/>
+<rect width="360" height="220" fill="url(#grid)"/>
+<path d="M23 38V179Q23 188 32 188H166Q175 188 175 179V38" stroke="#edf3ff" fill="none" />
+<path d="M30 100q35 -15 68 0t70 0V181H30Z" stroke="#74dffc" fill="#123754" />
+<rect x="88" y="44" width="20" height="102" rx="7" stroke="#c4acff" fill="#141731"/>
+<path d="M98 44V25H233V65" stroke="#c4acff" fill="none" />
+<path d="M98 44V25H233V65" stroke="#edf3ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<path d="M222 62v48 M196 74h76" stroke="#c4acff" fill="none" />
+<path d="M228 62v48 M196 80h76" stroke="#c4acff" fill="none" />
+<path d="M234 62v48 M196 86h76" stroke="#c4acff" fill="none" />
+<path d="M240 62v48 M196 92h76" stroke="#c4acff" fill="none" />
+<path d="M246 62v48 M196 98h76" stroke="#c4acff" fill="none" />
+<rect x="202" y="68" width="64" height="36" rx="5" stroke="#74dffc" fill="#141731"/>
+<text x="234" y="90" text-anchor="middle" stroke="none" fill="#74dffc" font-family="monospace" font-weight="bold" font-size="12">Arduino</text>
+<path d="M267 86H305V129" stroke="#c4acff" fill="none" />
+<path d="M267 86H305V129" stroke="#edf3ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<path d="M254 174C231 174 232 141 256 141C264 111 308 114 312 144C342 139 345 175 322 175Z" stroke="#74dffc" fill="#141731" />
+<text x="287" y="159" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Status</text>
+<text x="96" y="170" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Probe</text>
+<text x="98" y="209" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Greywater</text>
+<text x="289" y="198" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Cloud</text>
+<circle cx="47" cy="142" r="4" stroke="#74dffc" fill="none"/>
+<circle cx="66" cy="116" r="4" stroke="#74dffc" fill="none"/>
+<circle cx="142" cy="148" r="4" stroke="#74dffc" fill="none"/>
+<circle cx="126" cy="128" r="4" stroke="#74dffc" fill="none"/></svg>

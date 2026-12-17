@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<title>RXSH OS or MagicOS is patched for the Redmi display and camera.</title>
+<defs>
+<pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+<path d="M15 0H0V15" stroke="#acaaff" opacity=".10" stroke-width="1"/>
+</pattern>
+<radialGradient id="halo">
+<stop stop-color="#67e8f9" stop-opacity=".16"/>
+<stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="spectrum">
+<stop stop-color="#fb7185"/>
+<stop offset=".45" stop-color="#bc85ff"/>
+<stop offset="1" stop-color="#46e7fb"/>
+</linearGradient>
+</defs>
+<rect width="360" height="220" fill="#090e20"/>
+<rect width="360" height="220" fill="url(#halo)"/>
+<rect width="360" height="220" fill="url(#grid)"/>
+<rect x="143" y="19" width="84" height="182" rx="14" stroke="#edf3ff" fill="#141731"/>
+<rect x="149" y="26" width="72" height="168" rx="10" stroke="#67e8f9" fill="url(#halo)"/>
+<circle cx="185" cy="33" r="3" stroke="#c4acff" fill="#c4acff"/>
+<path d="M155 110l30 -14 30 14 -30 14Z" stroke="#c4acff" fill="#141731" />
+<path d="M155 121l30 -14 30 14 -30 14Z" stroke="#67e8f9" fill="#141731" />
+<path d="M155 132l30 -14 30 14 -30 14Z" stroke="#c4acff" fill="#141731" />
+<path d="M155 143l30 -14 30 14 -30 14Z" stroke="#67e8f9" fill="#141731" />
+<text x="185" y="72" text-anchor="middle" stroke="none" fill="#67e8f9" font-family="monospace" font-weight="bold" font-size="13">sweet</text>
+<text x="185" y="176" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">120 Hz</text>
+<rect x="12" y="37" width="97" height="53" rx="6" stroke="#c4acff" fill="#141731"/>
+<text x="60" y="58" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">RXSH OS</text>
+<text x="60" y="78" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">MagicOS</text>
+<path d="M109 64H132L156 88V108 M62 147H117L155 130 M217 112L251 78H279 M217 140H268" stroke="#c4acff" fill="none" />
+<path d="M109 64H132L156 88V108 M62 147H117L155 130 M217 112L251 78H279 M217 140H268" stroke="#edf3ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<path d="M51 123v48 M25 135h76" stroke="#c4acff" fill="none" />
+<path d="M57 123v48 M25 141h76" stroke="#c4acff" fill="none" />
+<path d="M63 123v48 M25 147h76" stroke="#c4acff" fill="none" />
+<path d="M69 123v48 M25 153h76" stroke="#c4acff" fill="none" />
+<path d="M75 123v48 M25 159h76" stroke="#c4acff" fill="none" />
+<rect x="31" y="129" width="64" height="36" rx="5" stroke="#67e8f9" fill="#141731"/>
+<text x="63" y="151" text-anchor="middle" stroke="none" fill="#67e8f9" font-family="monospace" font-weight="bold" font-size="12">PATCH</text>
+<text x="61" y="188" text-anchor="middle" stroke="none" fill="#c4acff" font-family="monospace" font-weight="bold" font-size="13">Build tools</text>
+<circle cx="298" cy="65" r="20" stroke="#67e8f9" fill="#141731"/>
+<circle cx="298" cy="65" r="11" stroke="#c4acff" fill="#141731"/>
+<circle cx="298" cy="65" r="5" stroke="#67e8f9" fill="#67e8f9"/>
+<text x="298" y="102" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Camera</text>
+<path d="M273 146v6" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M278 131v36" stroke="#67e8f9" fill="none" stroke-width="3"/>
+<path d="M283 125v48" stroke="#67e8f9" fill="none" stroke-width="3"/>
+<path d="M288 129v40" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M293 140v18" stroke="#67e8f9" fill="none" stroke-width="3"/>
+<path d="M298 144v10" stroke="#67e8f9" fill="none" stroke-width="3"/>
+<path d="M303 142v14" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M308 145v8" stroke="#67e8f9" fill="none" stroke-width="3"/>
+<path d="M313 141v16" stroke="#67e8f9" fill="none" stroke-width="3"/>
+<path d="M318 143v12" stroke="#c4acff" fill="none" stroke-width="3"/>
+<path d="M323 140v18" stroke="#67e8f9" fill="none" stroke-width="3"/>
+<text x="299" y="188" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Display</text></svg>

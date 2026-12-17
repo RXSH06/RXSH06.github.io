@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<title>Field sensors relay crop conditions to a remote monitor.</title>
+<defs>
+<pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+<path d="M15 0H0V15" stroke="#acaaff" opacity=".10" stroke-width="1"/>
+</pattern>
+<radialGradient id="halo">
+<stop stop-color="#93eab2" stop-opacity=".16"/>
+<stop offset="1" stop-color="#93eab2" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="spectrum">
+<stop stop-color="#fb7185"/>
+<stop offset=".45" stop-color="#bc85ff"/>
+<stop offset="1" stop-color="#46e7fb"/>
+</linearGradient>
+</defs>
+<rect width="360" height="220" fill="#090e20"/>
+<rect width="360" height="220" fill="url(#halo)"/>
+<rect width="360" height="220" fill="url(#grid)"/>
+<path d="M12 202l90 -80" stroke="#c4acff" fill="none" />
+<path d="M47 202l90 -80" stroke="#c4acff" fill="none" />
+<path d="M82 202l90 -80" stroke="#c4acff" fill="none" />
+<path d="M117 202l90 -80" stroke="#c4acff" fill="none" />
+<path d="M152 202l90 -80" stroke="#c4acff" fill="none" />
+<g transform="translate(64 150)">
+<path d="M0 0V-37 M0 -19Q-25 -18 -22 -39Q0 -37 0 -19 M0 -29Q23 -30 22 -49Q0 -44 0 -29" stroke="#93eab2" fill="#15403d" />
+</g>
+<g transform="translate(115 162)">
+<path d="M0 0V-37 M0 -19Q-25 -18 -22 -39Q0 -37 0 -19 M0 -29Q23 -30 22 -49Q0 -44 0 -29" stroke="#93eab2" fill="#15403d" />
+</g>
+<g transform="translate(163 143)">
+<path d="M0 0V-37 M0 -19Q-25 -18 -22 -39Q0 -37 0 -19 M0 -29Q23 -30 22 -49Q0 -44 0 -29" stroke="#93eab2" fill="#15403d" />
+</g>
+<g transform="translate(107 119)">
+<path d="M0 0V-37 M0 -19Q-25 -18 -22 -39Q0 -37 0 -19 M0 -29Q23 -30 22 -49Q0 -44 0 -29" stroke="#93eab2" fill="#15403d" />
+</g>
+<circle cx="50" cy="46" r="3" stroke="#93eab2" fill="#93eab2"/>
+<path d="M44 40q6 -6 12 0" stroke="#93eab2" fill="none" />
+<path d="M38 34q12 -12 24 0" stroke="#93eab2" fill="none" />
+<path d="M32 28q18 -18 36 0" stroke="#93eab2" fill="none" />
+<path d="M50 47V94" stroke="#93eab2" fill="none" />
+<path d="M58 46H226L253 73V96" stroke="#c4acff" fill="none" />
+<path d="M58 46H226L253 73V96" stroke="#edf3ff" fill="none" stroke-width="3" stroke-dasharray="3 16"/>
+<text x="141" y="34" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Sensor readings</text>
+<rect x="219" y="94" width="126" height="83" rx="7" stroke="#edf3ff" fill="#141731"/>
+<path d="M230 106V160H335 M256 178V190H308" stroke="#c4acff" fill="none" />
+<path d="M233 147L248 128L263 137L278 114L300 131L330 107" stroke="#93eab2" fill="none" />
+<text x="282" y="209" text-anchor="middle" stroke="none" fill="#edf3ff" font-family="monospace" font-weight="bold" font-size="13">Remote view</text></svg>
