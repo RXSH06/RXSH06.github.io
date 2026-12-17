@@ -16,9 +16,6 @@ export function Skills() {
     { name: "PCB Design", level: "Intermediate" },
     { name: "Custom PC Builds", level: "Advanced" },
     { name: "Android OS Testing", level: "Advanced" },
-  ];
-
-  const appliedSkills = [
     { name: "ROM Porting", repo: "PIPA" },
     { name: "Smali Patching", repo: "RN10PRO" },
     { name: "Gemini Live API", repo: "sora-desktop-assistant" },
@@ -39,39 +36,35 @@ export function Skills() {
         >
           <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">03 / Skills</div>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
-            Technologies I <span className="text-starlight">work with</span>
+            What I <span className="text-starlight">use</span>
           </h2>
         </motion.div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
           {skills.map((skill, i) => (
             <motion.div
               key={skill.name}
               initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.5, delay: i * 0.05, ease: EASE }}
-              className="panel group flex flex-col items-center justify-center px-2 py-6 sm:px-4 rounded-2xl transition-colors text-center"
+              transition={{ duration: 0.5, delay: (i % 4) * 0.05, ease: EASE }}
+              className="panel relative group flex flex-col items-center justify-center px-2 py-6 sm:px-4 rounded-2xl transition-colors text-center"
             >
               <div className="text-base sm:text-lg font-semibold text-zinc-200 mb-2">{skill.name}</div>
-              <div className="text-[10px] sm:text-xs font-medium uppercase tracking-wider text-muted">{skill.level}</div>
+              {skill.repo ? (
+                <a
+                  href={`https://github.com/RXSH06/${skill.repo}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`See ${skill.name} in ${skill.repo} on GitHub`}
+                  className="inline-flex items-center gap-1 text-xs text-violet-300 hover:text-white after:absolute after:inset-0"
+                >
+                  GitHub <ArrowUpRight size={14} aria-hidden="true" />
+                </a>
+              ) : (
+                <span className="text-[10px] sm:text-xs font-medium uppercase tracking-wider text-muted">{skill.level}</span>
+              )}
             </motion.div>
-          ))}
-        </div>
-
-        <h3 className="mt-12 mb-5 text-xl font-semibold text-white">Skills in my GitHub projects</h3>
-        <div className="flex flex-wrap gap-3">
-          {appliedSkills.map(({ name, repo }) => (
-            <a
-              key={name}
-              href={`https://github.com/RXSH06/${repo}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`See ${name} in ${repo} on GitHub`}
-              className="glass-chip inline-flex items-center gap-2 rounded-full px-4 py-3 text-sm text-zinc-200 hover:text-violet-300 focus-visible:outline-violet-300"
-            >
-              {name} <ArrowUpRight size={15} className="text-violet-300" aria-hidden="true" />
-            </a>
           ))}
         </div>
 

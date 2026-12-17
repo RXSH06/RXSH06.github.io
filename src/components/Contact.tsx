@@ -58,7 +58,7 @@ export function Contact() {
         >
           <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">06 / Contact</div>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
-            Let&apos;s talk about <span className="text-starlight">your project</span>
+            Say <span className="text-starlight">hello</span>
           </h2>
         </motion.div>
 
@@ -162,7 +162,7 @@ export function Contact() {
                 </div>
                 <div>
                   <label className="block text-xs font-bold tracking-widest text-muted uppercase mb-2">Message</label>
-                  <textarea rows={4} name="message" className="glass-chip w-full rounded-xl px-4 py-3 text-white placeholder:text-muted focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-300/60 resize-none" placeholder="Tell me about your project..." required />
+                  <textarea rows={4} name="message" className="glass-chip w-full rounded-xl px-4 py-3 text-white placeholder:text-muted focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-300/60 resize-none" placeholder="What caught your eye?" required />
                 </div>
                 {error && <p className="text-sm text-red-400">{error}</p>}
                 <button

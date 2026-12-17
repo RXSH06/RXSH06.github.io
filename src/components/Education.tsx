@@ -32,7 +32,7 @@ export function Education() {
         >
           <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">05 / Education</div>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
-            Academic <span className="text-starlight">background</span>
+            My <span className="text-starlight">education</span>
           </h2>
         </motion.div>
 

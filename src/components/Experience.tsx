@@ -57,7 +57,7 @@ export function Experience() {
         >
           <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">04 / Experience</div>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
-            Professional <span className="text-starlight">journey</span>
+            Where I&apos;ve <span className="text-starlight">worked</span>
           </h2>
         </motion.div>
 

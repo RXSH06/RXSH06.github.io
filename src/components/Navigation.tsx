@@ -104,7 +104,7 @@ export function Navigation() {
             href="#contact"
             className="text-sm font-medium bg-white text-black px-4 py-2 rounded-full transition-[background-color,transform] duration-300 ease-out hover:bg-zinc-200"
           >
-            Get In Touch
+            Say hello
           </a>
         </nav>
 

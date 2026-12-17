@@ -22,10 +22,10 @@ export function About() {
         >
           <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">01 / About</div>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
-            Turning ideas into <span className="text-starlight">intelligent systems</span>
+            About <span className="text-starlight">me</span>
           </h2>
           <p className="text-lg text-zinc-400 max-w-2xl">
-            Hardware meets software — building the future of embedded tech at India&apos;s premier research institute.
+            Bangalore, India
           </p>
         </motion.div>
 
@@ -56,7 +56,7 @@ export function About() {
               transition={{ duration: 0.7, delay: 0.15, ease: EASE }}
               className="text-2xl md:text-3xl font-medium leading-snug tracking-tight text-white"
             >
-              I build intelligent embedded systems at the intersection of <span className="text-muted">hardware and software</span>, creating next-gen <span className="text-muted">IoT and robotics</span> solutions.
+              I like tracing what happens between a sensor reading and a physical response, like a headlight dipping when another car approaches.
             </motion.div>
 
             <motion.div
@@ -67,10 +67,10 @@ export function About() {
               className="panel flex flex-col gap-6 rounded-3xl p-8 text-zinc-300 leading-relaxed"
             >
               <p>
-                Engineering graduate from <strong className="text-zinc-200 font-semibold">BMS Institute of Technology & Management</strong> specializing in Embedded Systems, IoT, and System Programming. Currently a <strong className="text-zinc-200 font-semibold">Project Associate at IISc</strong>, developing sensor-driven intelligent systems bridging hardware and software.
+                I graduated from <strong className="text-zinc-200 font-semibold">BMS Institute of Technology & Management</strong> and now work as a <strong className="text-zinc-200 font-semibold">Project Associate at IISc</strong>, where I develop sensor systems.
               </p>
               <p>
-                Expertise spans C++, Python, Arduino, microcontrollers, Linux, Docker, and AI-enabled robotics — from real-time monitoring devices to autonomous robots with speech and facial recognition.
+                I use C++ and Python for projects ranging from Arduino monitors to robots that recognize faces and respond to speech.
               </p>
 
               <div className="flex flex-wrap gap-2 mt-4">

@@ -53,7 +53,7 @@ export function Hero() {
           className="glass mb-8 inline-flex items-center rounded-full px-4 py-1.5 text-xs font-medium text-zinc-200"
         >
           <span className="mr-2 h-1.5 w-1.5 rounded-full bg-violet-300 shadow-[0_0_8px_rgba(196,181,253,0.8)]" />
-          Available for opportunities
+          Project Associate · IISc Bangalore
         </motion.div>
 
         <motion.h1
@@ -63,22 +63,19 @@ export function Hero() {
           className="text-balance text-5xl font-semibold tracking-tighter text-white sm:text-7xl lg:text-8xl [text-shadow:0_2px_30px_rgba(0,0,0,0.6)]"
         >
           <motion.span variants={headlineLine} className="block mb-4 text-4xl sm:text-6xl text-zinc-300 font-medium">
-            I&apos;m Rishi Kiran P.
-          </motion.span>
-          <motion.span variants={headlineLine} className="block">
-            Building intelligent
+            Embedded systems & Android
           </motion.span>
           <motion.span variants={headlineLine} className="block text-starlight">
-            embedded systems
+            Rishi Kiran P
           </motion.span>
+
         </motion.h1>
 
         <motion.p
           {...fadeIn(0.4)}
           className="mt-8 max-w-2xl text-lg text-zinc-300 leading-relaxed [text-shadow:0_1px_16px_rgba(0,0,0,0.8)]"
         >
-          Engineering graduate specializing in Embedded Systems, IoT & System Programming.
-          Building next-gen solutions at the intersection of hardware and software.
+          I build sensor systems at IISc. In my own projects, I port Android ROMs, experiment with voice assistants, and program microcontrollers.
         </motion.p>
 
         <motion.div {...fadeIn(0.5)} className="mt-10 flex flex-col sm:flex-row items-center gap-4">
@@ -89,7 +86,7 @@ export function Hero() {
             href="#projects"
             className="flex h-12 items-center justify-center rounded-full bg-white px-8 text-sm font-medium text-black transition-[background-color,transform] duration-300 ease-out hover:bg-zinc-200"
           >
-            View Projects
+            My projects
           </a>
           <a
             ref={secondaryRef}
@@ -98,7 +95,7 @@ export function Hero() {
             href="#contact"
             className="glass flex h-12 items-center justify-center rounded-full px-8 text-sm font-medium text-white"
           >
-            Get In Touch
+            Say hello
           </a>
           <a
             ref={tertiaryRef}
