@@ -15,11 +15,11 @@ export function Footer() {
   return (
     <footer className="px-6 pb-10 pt-4">
       <div className="panel container mx-auto max-w-6xl rounded-3xl px-8 py-6 flex flex-col md:flex-row justify-between items-center gap-6">
-        <p className="text-xs font-mono uppercase tracking-widest text-zinc-600">
+        <p className="text-xs font-mono uppercase tracking-widest text-muted">
           © 2026 — Designed & Developed by Rishi Kiran P
         </p>
 
-        <div className="flex items-center gap-6">
+        <div className="flex items-center gap-5">
           <a
             href="https://github.com/RXSH06"
             target="_blank"
@@ -35,7 +35,7 @@ export function Footer() {
             href="https://www.linkedin.com/in/rishi-kiran-489aa6268/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-zinc-500 hover:text-violet-300 transition-[color,transform] duration-300 ease-out"
+            className="text-muted hover:text-violet-300 transition-[color,transform] duration-300 ease-out"
             aria-label="LinkedIn"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
@@ -47,7 +47,7 @@ export function Footer() {
             href="https://wa.me/916362479951"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-zinc-500 hover:text-violet-300 transition-[color,transform] duration-300 ease-out"
+            className="text-muted hover:text-violet-300 transition-[color,transform] duration-300 ease-out"
             aria-label="WhatsApp"
           >
             <Phone size={20} />
@@ -57,7 +57,7 @@ export function Footer() {
             onMouseMove={email.onMouseMove}
             onMouseLeave={email.onMouseLeave}
             href="mailto:rishikiran7777@gmail.com"
-            className="text-zinc-500 hover:text-white transition-[color,transform] duration-300 ease-out"
+            className="text-muted hover:text-violet-300 transition-[color,transform] duration-300 ease-out"
             aria-label="Email"
           >
             <Mail size={20} />

@@ -79,7 +79,7 @@ export function Projects() {
   ];
 
   return (
-    <section id="projects" className="py-32 px-6">
+    <section id="projects" className="py-16 md:py-32 px-6">
       <div className="container mx-auto max-w-6xl">
         <motion.div 
           initial={{ opacity: 0, y: 12 }}
@@ -89,7 +89,7 @@ export function Projects() {
           className="mb-16 flex flex-wrap items-end justify-between gap-5"
         >
           <div>
-            <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-4">02 / Projects</div>
+            <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">02 / Projects</div>
             <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white">
               Featured <span className="text-starlight">work</span>
             </h2>
@@ -112,7 +112,7 @@ export function Projects() {
               initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: i * 0.1, ease: EASE }}
+              transition={{ duration: 0.6, delay: (i % 2) * 0.1, ease: EASE }}
               className={`panel relative flex flex-col justify-between overflow-hidden rounded-3xl p-8 ${project.colSpan}`}
             >
               <div className="flex justify-between items-start z-10">
@@ -146,7 +146,7 @@ export function Projects() {
                       </a>
                     )}
                     {project.date && (
-                      <div className="mt-4 text-xs font-mono text-zinc-600 uppercase tracking-widest">{project.date}</div>
+                      <div className="mt-4 text-xs font-mono text-muted uppercase tracking-widest">{project.date}</div>
                     )}
                   </div>
                 </div>

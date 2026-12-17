@@ -21,7 +21,7 @@ export function Education() {
   ];
 
   return (
-    <section id="education" className="py-32 px-6">
+    <section id="education" className="py-16 md:py-32 px-6">
       <div className="container mx-auto max-w-4xl">
         <motion.div 
           initial={{ opacity: 0, y: 12 }}
@@ -30,7 +30,7 @@ export function Education() {
           transition={{ duration: 0.7, ease: EASE }}
           className="mb-16"
         >
-          <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-4">05 / Education</div>
+          <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">05 / Education</div>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
             Academic <span className="text-starlight">background</span>
           </h2>
@@ -51,7 +51,7 @@ export function Education() {
               </div>
               <h3 className="text-xl font-semibold text-white mb-2 leading-snug">{edu.degree}</h3>
               <div className="text-zinc-400 font-medium mb-4">{edu.school}</div>
-              <div className="mt-auto text-xs font-mono text-zinc-500 uppercase tracking-widest">
+              <div className="mt-auto text-xs font-mono text-muted uppercase tracking-widest">
                 {edu.date}
               </div>
             </motion.div>

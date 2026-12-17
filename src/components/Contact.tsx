@@ -47,7 +47,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-32 px-6">
+    <section id="contact" className="py-16 md:py-32 px-6">
       <div className="container mx-auto max-w-6xl">
         <motion.div 
           initial={{ opacity: 0, y: 12 }}
@@ -56,7 +56,7 @@ export function Contact() {
           transition={{ duration: 0.7, ease: EASE }}
           className="mb-16 text-center md:text-left"
         >
-          <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-4">06 / Contact</div>
+          <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">06 / Contact</div>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
             Let&apos;s talk about <span className="text-starlight">your project</span>
           </h2>
@@ -75,7 +75,7 @@ export function Contact() {
                 <Phone size={20} />
               </div>
               <div>
-                <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-1">WhatsApp</div>
+                <div className="text-xs font-bold tracking-widest text-muted uppercase mb-1">WhatsApp</div>
                 <a
                   ref={whatsappRef}
                   onMouseMove={whatsapp.onMouseMove}
@@ -95,7 +95,7 @@ export function Contact() {
                 <MapPin size={20} />
               </div>
               <div>
-                <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-1">Location</div>
+                <div className="text-xs font-bold tracking-widest text-muted uppercase mb-1">Location</div>
                 <div className="text-lg font-medium text-white">Bangalore, India</div>
               </div>
             </div>
@@ -109,7 +109,7 @@ export function Contact() {
                 </svg>
               </div>
               <div>
-                <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-1">LinkedIn</div>
+                <div className="text-xs font-bold tracking-widest text-muted uppercase mb-1">LinkedIn</div>
                 <a
                   ref={linkedinRef}
                   onMouseMove={linkedin.onMouseMove}
@@ -145,7 +145,7 @@ export function Contact() {
                 <p className="text-zinc-400 max-w-sm">Thank you for reaching out. I&apos;ll get back to you as soon as possible.</p>
                 <button 
                   onClick={() => setIsSubmitted(false)}
-                  className="mt-8 text-sm font-medium text-zinc-500 hover:text-white transition-colors"
+                  className="mt-8 text-sm font-medium text-muted hover:text-white transition-colors"
                 >
                   Send another message
                 </button>
@@ -153,16 +153,16 @@ export function Contact() {
             ) : (
               <form ref={formRef} className="flex flex-col gap-6" onSubmit={handleSubmit}>
                 <div>
-                  <label className="block text-xs font-bold tracking-widest text-zinc-500 uppercase mb-2">Name</label>
-                  <input type="text" name="user_name" className="glass-chip w-full rounded-xl px-4 py-3 text-white placeholder:text-zinc-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-300/60" placeholder="John Doe" required />
+                  <label className="block text-xs font-bold tracking-widest text-muted uppercase mb-2">Name</label>
+                  <input type="text" name="user_name" className="glass-chip w-full rounded-xl px-4 py-3 text-white placeholder:text-muted focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-300/60" placeholder="John Doe" required />
                 </div>
                 <div>
-                  <label className="block text-xs font-bold tracking-widest text-zinc-500 uppercase mb-2">Email</label>
-                  <input type="email" name="user_email" className="glass-chip w-full rounded-xl px-4 py-3 text-white placeholder:text-zinc-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-300/60" placeholder="john@example.com" required />
+                  <label className="block text-xs font-bold tracking-widest text-muted uppercase mb-2">Email</label>
+                  <input type="email" name="user_email" className="glass-chip w-full rounded-xl px-4 py-3 text-white placeholder:text-muted focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-300/60" placeholder="john@example.com" required />
                 </div>
                 <div>
-                  <label className="block text-xs font-bold tracking-widest text-zinc-500 uppercase mb-2">Message</label>
-                  <textarea rows={4} name="message" className="glass-chip w-full rounded-xl px-4 py-3 text-white placeholder:text-zinc-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-300/60 resize-none" placeholder="Tell me about your project..." required />
+                  <label className="block text-xs font-bold tracking-widest text-muted uppercase mb-2">Message</label>
+                  <textarea rows={4} name="message" className="glass-chip w-full rounded-xl px-4 py-3 text-white placeholder:text-muted focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-300/60 resize-none" placeholder="Tell me about your project..." required />
                 </div>
                 {error && <p className="text-sm text-red-400">{error}</p>}
                 <button

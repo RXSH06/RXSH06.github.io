@@ -11,7 +11,7 @@ export function About() {
   ];
 
   return (
-    <section id="about" className="py-32 px-6">
+    <section id="about" className="py-16 md:py-32 px-6">
       <div className="container mx-auto max-w-6xl">
         <motion.div 
           initial={{ opacity: 0, y: 12 }}
@@ -20,7 +20,7 @@ export function About() {
           transition={{ duration: 0.7, ease: EASE }}
           className="mb-16"
         >
-          <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-4">01 / About</div>
+          <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">01 / About</div>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
             Turning ideas into <span className="text-starlight">intelligent systems</span>
           </h2>
@@ -56,7 +56,7 @@ export function About() {
               transition={{ duration: 0.7, delay: 0.15, ease: EASE }}
               className="text-2xl md:text-3xl font-medium leading-snug tracking-tight text-white"
             >
-              I build intelligent embedded systems at the intersection of <span className="text-zinc-500">hardware and software</span>, creating next-gen <span className="text-zinc-500">IoT and robotics</span> solutions.
+              I build intelligent embedded systems at the intersection of <span className="text-muted">hardware and software</span>, creating next-gen <span className="text-muted">IoT and robotics</span> solutions.
             </motion.div>
 
             <motion.div

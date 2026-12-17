@@ -46,7 +46,7 @@ export function Experience() {
   ];
 
   return (
-    <section id="experience" className="py-32 px-6">
+    <section id="experience" className="py-16 md:py-32 px-6">
       <div className="container mx-auto max-w-4xl">
         <motion.div 
           initial={{ opacity: 0, y: 12 }}
@@ -55,7 +55,7 @@ export function Experience() {
           transition={{ duration: 0.7, ease: EASE }}
           className="mb-16"
         >
-          <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-4">04 / Experience</div>
+          <div className="text-xs font-bold tracking-widest text-muted uppercase mb-4">04 / Experience</div>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
             Professional <span className="text-starlight">journey</span>
           </h2>
@@ -73,7 +73,7 @@ export function Experience() {
             >
               {/* Date & Timeline Column */}
               <div className="md:w-[200px] flex-shrink-0 flex md:flex-col md:text-right md:items-end gap-4 md:gap-0">
-                <div className="text-xs font-mono text-zinc-500 uppercase tracking-widest mt-1">
+                <div className="text-xs font-mono text-muted uppercase tracking-widest mt-1">
                   {exp.date}
                 </div>
               </div>
