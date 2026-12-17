@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Cpu, Wifi, Activity, Mic, MonitorPlay, CarFront } from "lucide-react";
+import { Cpu, Wifi, Activity, Mic, MonitorPlay, CarFront, Tablet, Smartphone, ArrowUpRight } from "lucide-react";
 import { EASE } from "@/lib/motion";
 
 export function Projects() {
@@ -58,6 +58,24 @@ export function Projects() {
       icon: <Wifi className="w-8 h-8 text-zinc-400" />,
       colSpan: "md:col-span-1",
     },
+    {
+      id: "07",
+      title: "Xiaomi Pad 6 ROMs",
+      desc: "I paired HyperOS 3 from the Pad 6S Pro and an Android 16 MagicOS image with the Pad 6 hardware stack in two separate ports.",
+      tags: ["PIPA", "HyperOS", "MagicOS"],
+      icon: <Tablet className="w-8 h-8 text-zinc-400" />,
+      colSpan: "md:col-span-1",
+      repo: "PIPA",
+    },
+    {
+      id: "08",
+      title: "Redmi Note 10 Pro ROMs",
+      desc: "I built tools to package RXSH OS 4.0 and port MagicOS 10 to the Redmi Note 10 Pro, with patches for display brightness, 120 Hz refresh and camera compatibility.",
+      tags: ["RN10PRO", "RXSH OS", "MagicOS"],
+      icon: <Smartphone className="w-8 h-8 text-zinc-400" />,
+      colSpan: "md:col-span-2",
+      repo: "RN10PRO",
+    },
   ];
 
   return (
@@ -68,12 +86,22 @@ export function Projects() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.7, ease: EASE }}
-          className="mb-16"
+          className="mb-16 flex flex-wrap items-end justify-between gap-5"
         >
-          <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-4">02 / Projects</div>
-          <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-6">
-            Featured <span className="text-starlight">work</span>
-          </h2>
+          <div>
+            <div className="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-4">02 / Projects</div>
+            <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-white">
+              Featured <span className="text-starlight">work</span>
+            </h2>
+          </div>
+          <a
+            href="https://github.com/RXSH06"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="glass-chip inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm text-zinc-200 hover:text-violet-300 focus-visible:outline-violet-300"
+          >
+            GitHub @RXSH06 <ArrowUpRight size={16} aria-hidden="true" />
+          </a>
         </motion.div>
 
         {/* Bento Grid */}
@@ -106,6 +134,17 @@ export function Projects() {
                     </div>
                     <h3 className="text-2xl font-semibold text-white mb-2">{project.title}</h3>
                     <p className="text-zinc-400 text-sm leading-relaxed max-w-md">{project.desc}</p>
+                    {project.repo && (
+                      <a
+                        href={`https://github.com/RXSH06/${project.repo}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`View ${project.repo} on GitHub`}
+                        className="mt-4 inline-flex items-center gap-1 py-2 text-sm font-medium text-violet-300 hover:text-white focus-visible:outline-violet-300"
+                      >
+                        View on GitHub <ArrowUpRight size={16} aria-hidden="true" />
+                      </a>
+                    )}
                     {project.date && (
                       <div className="mt-4 text-xs font-mono text-zinc-600 uppercase tracking-widest">{project.date}</div>
                     )}

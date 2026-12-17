@@ -21,6 +21,14 @@ export function Footer() {
 
         <div className="flex items-center gap-6">
           <a
+            href="https://github.com/RXSH06"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-zinc-400 hover:text-violet-300"
+          >
+            GitHub
+          </a>
+          <a
             ref={linkedinRef}
             onMouseMove={linkedin.onMouseMove}
             onMouseLeave={linkedin.onMouseLeave}
